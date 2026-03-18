@@ -1,6 +1,7 @@
 export type { TypegenOptions } from "./generator.js";
 export {
   generateTypesFromSql,
+  writeTypesFromSql,
   generateTypesFromFile,
-  writeTypesFromSqlFile
+  writeTypesFromFile
 } from "./generator.js";

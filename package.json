@@ -24,7 +24,9 @@
     "dev": "rollup -c -w",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit",
-    "typegen": "node dist/cli.js"
+    "typegen": "node dist/cli.js",
+    "test": "jest --watchman=false",
+    "test:watch": "jest --watch --watchman=false"
   },
   "keywords": [
     "typescript",
@@ -40,9 +42,12 @@
     "@rollup/plugin-commonjs": "^29.0.2",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
+    "@types/jest": "^29.5.14",
     "@types/node": "^25.5.0",
+    "jest": "^29.7.0",
     "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.4.0",
+    "ts-jest": "^29.4.6",
     "tslib": "^2.8.1",
     "typescript": "^5.9.3"
   }

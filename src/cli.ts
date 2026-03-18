@@ -1,5 +1,5 @@
 import { resolve } from "node:path";
-import { writeTypesFromSqlFile } from "./generator.js";
+import { writeTypesFromFile } from "./generator.js";
 
 interface CliArgs {
   input?: string;
@@ -55,7 +55,7 @@ async function main(): Promise<void> {
 
   const inputPath = resolve(process.cwd(), args.input);
   const outputPath = resolve(process.cwd(), args.output);
-  await writeTypesFromSqlFile(inputPath, outputPath);
+  await writeTypesFromFile(inputPath, outputPath);
   console.log(`Generated ${outputPath}`);
 }
 
